@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>حجز موعد - دكتور عبدالرحمن فيصل محمود</title>
+  <style>
+    body {
+      font-family: "Tahoma", sans-serif;
+      direction: rtl;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      text-align: center;
+    }
+
+    header {
+      background: #eee;
+      padding: 30px 10px;
+      font-size: 28px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .desc {
+      margin: 20px;
+      font-size: 16px;
+      color: #444;
+    }
+
+    .buttons {
+      margin: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      margin: 5px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      color: white;
+      text-decoration: none;
+    }
+
+    .btn-whatsapp {
+      background: #25d366;
+    }
+
+    .btn-call {
+      background: #3498db;
+    }
+
+    .form-box {
+      background: white;
+      margin: 30px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 400px;
+      border-radius: 15px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+      text-align: right;
+    }
+
+    .form-box h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #555;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background: linear-gradient(to right, #27ae60, #6abf7b);
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: linear-gradient(to right, #219150, #4aa165);
+    }
+  </style>
+</head>
+<body>
+
+  <header>إتصل بنا</header>
+
+  <div class="desc">
+    يمكنك حجز موعد للكشف مع د. عبدالرحمن فيصل محمود عن طريق واتساب أو الإتصال المباشر
+  </div>
+
+  <div class="buttons">
+    <a href="https://wa.me/01063383754" class="btn btn-whatsapp">واتساب</a>
+    <a href="tel:01063383754" class="btn btn-call">إتصال</a>
+  </div>
+
+  <div class="desc">
+    ويمكنك التواصل معنا من خلال إدخال بياناتك وسنتواصل معكم في أقرب وقت
+  </div>
+
+  <div class="form-box">
+    <h2>احجز موعدك الآن</h2>
+
+    <form>
+      <label for="name">* الإسم</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">* البريد الإلكتروني</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">* رقم الموبايل</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="request">* الطلب</label>
+      <textarea id="request" name="request" rows="3" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+  </div>
+
+</body>
+</html>
